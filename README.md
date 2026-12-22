@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  Soy estudiante del Grado en Ingeniería Informática en la UMA y ahora mismo estoy involucrado en diferentes proyectos. Me gustaría destacar <b>Balancea-App</b>, una aplicación para finanzas dedicada a controlar el balance de una manera personalizada a gusto del consumidor. Todavía se encuentra en fase de desarrollo.
+  Soy estudiante del Grado en Ingeniería Informática en la UMA y ahora mismo estoy involucrado en diferentes proyectos. Me gustaría destacar <b>SpotifyBar</b>, un widget para Windows 11 en el cual puedes tener el control de tu música a mano sin necesidad de tener la aplicación descargada y a simple vista en la barra de tareas.
 </p>
 
 <br>
